@@ -1,3 +1,2 @@
 # tinker
-play repo
-automation test in R projects
+play repo <br> automation test in R projects
